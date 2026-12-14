@@ -1,6 +1,0 @@
-metode,akurasi arah,keterangan
-Aturan: membuka jika ΔAF < 0 (tanpa pelatihan),0.6956521739130435,binomial p = 0.0466
-Aturan: menutup jika Δ(F8-F7) > 0 (tanpa pelatihan),0.6956521739130435,
-"Logistic Regression, leave-one-out",0.782608695652174,permutasi p = 0.0080
-"Logistic Regression, leave-one-block-out (4 blok)",0.8260869565217391,
-Kebetulan (rata-rata permutasi),0.41104347826086957,persentil 95% = 0.652

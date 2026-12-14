@@ -1,0 +1,8 @@
+claim,evidence,criterion,status,figures
+H1. The ~97% comes from temporal leakage,"shuffled 0.965, time-blocked 0.511, majority 0.551; episode hold-out p 0.86","gap > 0.30, blocked <= majority + 0.05, episode hold-out not above chance",SUPPORTED,fig05-fig08
+H2. No occipital alpha (Berger) effect in this recording,"AUC O1 0.50, O2 0.50; episode p 0.57/0.67; spectral AUC on unseen episodes 0.48 (p 0.13)","AUC 0.4-0.6, p > 0.05, spectral model not above chance",SUPPORTED,fig09
+H3. The information is eye movement at the forehead at moments of change,frontal ×2.62-4.35 vs occipital ×1.13-1.26 (p 0.0005); transition AUC 0.92 vs 0.69,"frontal min > 2, occipital max < 1.5, p < 0.05, AUC difference > 0.15",SUPPORTED,fig10-fig11
+H4. Video labels are late and miss eye events,"delay from peak +0.160 s (CI +0.117 to +0.375), from onset +0.273 s (CI +0.258 to +0.453); 8 unlabelled events",both CIs above 0 and at least one unlabelled event,SUPPORTED,fig12
+"Label meaning: 1 = open, 2 = closed",short episodes {2: 5}; blink-like events 6 (label 1) vs 0 (label 2),all short episodes are label 2 and more blink-like events under label 1,SUPPORTED,"fig02, fig12"
+Eye events are detectable on unseen data,"recall 0.68 (CI 0.46-0.85), precision 0.76, chance recall 0.14, p 0.0005",p < 0.05 versus shifted detections,SUPPORTED,fig13
+eeg_audit flags this dataset and not honest recordings,"this dataset: glitch WARN, leakage FAIL, baseline FAIL, brain_signal WARN, signal_source WARN, label_timing WARN; synthetic agreement 99.5%; graded faults flagged from 40 µV / 0.10 s / 600 µV",leakage FAIL and three recording WARNs here; >= 90% expected statuses on synthetic data,SUPPORTED,fig15-fig16

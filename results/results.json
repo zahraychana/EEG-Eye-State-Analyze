@@ -1,0 +1,184 @@
+{
+  "n_rows": 14980,
+  "duration_s": 117.03125,
+  "n_transitions": 23,
+  "n_episodes": 24,
+  "n_short_episodes": 5,
+  "majority_acc": 0.5512016021361815,
+  "short_episode_labels": {
+    "2": 5
+  },
+  "n_glitch_rows": 4,
+  "n_suspect_rows": 64,
+  "glitch_max_uV": 711542.13,
+  "autocorr_lag1": 0.9706479123819437,
+  "nn_within_100ms": 0.8198931909212283,
+  "nn_same_label": 0.9760347129506008,
+  "ess_rows": 14372,
+  "ess_range": [
+    157.8428567884518,
+    620.6929093656523
+  ],
+  "knn_shuffled_acc": 0.9648865153538051,
+  "knn_blocked_acc": 0.5110814419225634,
+  "knn_blocked_gap_acc": 0.47570093457943924,
+  "rf_shuffled_acc": 0.9333110814419225,
+  "rf_blocked_acc": 0.5200267022696929,
+  "lr_shuffled_acc": 0.6419225634178906,
+  "lr_blocked_acc": 0.3775033377837116,
+  "knn_loeo_bacc": 0.4003699591065404,
+  "knn_loeo_null_range": [
+    0.3309159637527052,
+    0.5945307416051818
+  ],
+  "knn_loeo_p_above": 0.8627450980392157,
+  "knn_block1s_acc": 0.726123720516244,
+  "knn_block10_acc": 0.5306408544726302,
+  "null_band_knn10": [
+    0.454305740987984,
+    0.5830924566088117
+  ],
+  "subset_shuffled": {
+    "All 14 sensors": 0.9643,
+    "Frontal only": 0.7566,
+    "Occipital only": 0.6148,
+    "Without frontal": 0.9083
+  },
+  "subset_blocked_range": [
+    0.4760627967983246,
+    0.5275466062528568
+  ],
+  "lc_shuffled_test": [
+    0.798464619492657,
+    0.9610814419225633
+  ],
+  "lc_blocked_test_range": [
+    0.4279038718291055,
+    0.4744993324432577
+  ],
+  "lc_train_full": {
+    "kNN (k=5)": 0.9869,
+    "Random Forest": 1.0
+  },
+  "n_drift_dominant": 8,
+  "drift_top_channel": "T7",
+  "lr_blocked_drift_removed": 0.44672897196261685,
+  "H1": true,
+  "alpha_auc_O1": 0.4950482558506277,
+  "alpha_auc_O2": 0.49694064214975087,
+  "alpha_ci_excl_05": [],
+  "berger_p": [
+    0.5743425657434257,
+    0.671032896710329
+  ],
+  "berger_cliff": [
+    -0.16883116883116878,
+    -0.11688311688311692
+  ],
+  "spectral_random_auc": 0.7489749574213083,
+  "spectral_loeo_auc": 0.4805399608906831,
+  "spectral_loeo_null": [
+    0.21506698631639234,
+    0.5422611440888704
+  ],
+  "spectral_loeo_p": 0.12935323383084577,
+  "alpha_auc_window_range": [
+    0.4815503875968993,
+    0.5125322997416021
+  ],
+  "H2": true,
+  "ratio_front_range": [
+    2.6207058890550146,
+    4.3530004755519345
+  ],
+  "ratio_back_range": [
+    1.1287821235653106,
+    1.2623753301035674
+  ],
+  "ratio_front_p": 0.0004997501249375312,
+  "frontal_peak_time_s": -0.125,
+  "frontal_peak_height": 5.404333338470664,
+  "transition_auc_front": 0.9193396226415095,
+  "transition_auc_front_train": 0.9333964811789555,
+  "transition_auc_back": 0.6931326304106548,
+  "transition_auc_all": 0.9076997780244174,
+  "transition_auc_front_10pct": 0.8997225305216426,
+  "H3": true,
+  "lag_n_clean": 14,
+  "lag_late": "12/14",
+  "lag_peak": [
+    0.16015625,
+    0.1171875,
+    0.375
+  ],
+  "lag_onset": [
+    0.2734375,
+    0.2578125,
+    0.453125
+  ],
+  "lag_peak_closing": 0.125,
+  "lag_peak_opening": 0.328125,
+  "n_unlabelled": 8,
+  "n_whole_head": 2,
+  "blink_label1": 6,
+  "blink_label2": 0,
+  "H4": true,
+  "label_meaning_ok": true,
+  "n_events": 19,
+  "det_tp": 13,
+  "det_n": 19,
+  "det_recall": 0.6842105263157895,
+  "det_recall_ci": [
+    0.4601040767532748,
+    0.8463562091220772
+  ],
+  "det_precision": 0.7647058823529411,
+  "det_f1": 0.7222222222222222,
+  "det_fa_per_min": 2.0507343124165556,
+  "det_null_recall": 0.1406315789473684,
+  "det_p": 0.0004997501249375312,
+  "det_train_f1": 0.8216749137801769,
+  "det_test_f1_block_mean": 0.6626984126984127,
+  "det_worst_block": {
+    "block": 2,
+    "events": 2,
+    "K": 4.5,
+    "F1": 0.3333333333333333
+  },
+  "det_fa": 4,
+  "det_fa_near_unlabelled": 4,
+  "det_recall_by_tol": {
+    "0.25": 0.5263,
+    "0.5": 0.6842,
+    "0.75": 0.6842
+  },
+  "detector_ok": true,
+  "audit_real": {
+    "glitch": "WARN",
+    "leakage": "FAIL",
+    "baseline": "FAIL",
+    "brain_signal": "WARN",
+    "signal_source": "WARN",
+    "label_timing": "WARN"
+  },
+  "audit_agreement": 0.995,
+  "audit_deviations": {
+    "Eye movements only / brain_signal": "PASS 1/20",
+    "Eye movements only / signal_source": "INFO 1/20"
+  },
+  "audit_consistent": true,
+  "sens": {
+    "eye_uV": 40.0,
+    "delay_s": 0.1,
+    "glitch_uV": 600.0,
+    "eye_ratio": 3.04,
+    "honest_warn_max": 0.0,
+    "delay0_warn": 0.0
+  },
+  "sens_real": {
+    "ratio": 3.6,
+    "delay_s": 0.16015625,
+    "glitch_uV": 4516.4133
+  },
+  "tool_ok": true
+}
