@@ -1,0 +1,8 @@
+klaim,angka,kriteria,status,bukti
+H1. 97% berasal dari kebocoran waktu,"acak 0.965, berurutan 0.511, mayoritas 0.551","selisih > 0,30 dan berurutan <= mayoritas + 0,05",TERBUKTI,"fig05, kebocoran_skema_split.csv"
+H2. Tanda alpha (Berger) tidak terdeteksi,"AUC O1 0.50, O2 0.50; p segmen 0.57/0.67; AUC spektrum per segmen 0.49","AUC 0,4-0,6, p > 0,05, AUC spektrum per segmen < 0,6",TERBUKTI,"fig06-08, uji_berger_segmen.csv"
+H3. Informasi ada di sensor dahi saat transisi,rasio dahi 2.62-4.35x vs oksipital 1.13-1.26x; AUC transisi 0.92 vs 0.69,"rasio dahi min > 2, oksipital maks < 1,5, selisih AUC > 0,15",TERBUKTI,"fig09-10, rasio_sinyal_transisi.csv"
+Arah buka/tutup terbaca dari bentuk sinyal,"LOO 0.78 (p perm 0.008), LOBO 0.83","p permutasi < 0,05 dan LOBO > 0,70","DIDUKUNG (pendukung, n kecil)","fig11-12, klasifikasi_arah.csv"
+Label video tertinggal dari sinyal,"median +0.160 s, CI95 +0.117 s sampai +0.375 s (n=14)",CI95 tidak memuat 0,TERBUKTI,"fig13, jeda_label.csv"
+"Arti label: 1 = terbuka, 2 = tertutup",segmen pendek berlabel 2: {2: 5}; laju kedip 8.9 vs 1.5 per menit,semua segmen pendek berlabel 2 dan laju kedip label 1 > 2x label 2,DIDUKUNG (indikator searah),"fig01, fig14"
+Kejadian buka/tutup terdeteksi di atas kebetulan,"recall 0.68 (CI 0.46-0.85), alarm palsu 2.05/menit, p 0.0005","p < 0,05 terhadap pergeseran acak",TERBUKTI,"fig15, detektor_lobo.csv"

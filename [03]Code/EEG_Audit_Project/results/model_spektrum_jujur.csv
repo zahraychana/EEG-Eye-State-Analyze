@@ -1,0 +1,7 @@
+fitur,skema,AUC,balanced_acc
+Semua kanal,Window acak 5-fold,0.752980508421119,0.6779158518892323
+Semua kanal,Leave-one-segment-out,0.48609096070144453,0.48951302592569224
+"Hanya dahi (AF3, AF4, F7, F8)",Window acak 5-fold,0.6327508988834921,0.5791963666183058
+"Hanya dahi (AF3, AF4, F7, F8)",Leave-one-segment-out,0.3745032485964802,0.39825269665047625
+"Hanya oksipital (O1, O2)",Window acak 5-fold,0.44420614394751784,0.4435122689711727
+"Hanya oksipital (O1, O2)",Leave-one-segment-out,0.07635778716962091,0.20655396454929667

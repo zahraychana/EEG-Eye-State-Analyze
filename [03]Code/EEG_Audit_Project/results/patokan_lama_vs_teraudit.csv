@@ -1,0 +1,7 @@
+patokan,tugas,pembagian data,metrik,skor
+Lama (umum di tutorial),Tebak keadaan mata per baris,Acak 10-fold,Akurasi KNN,0.965
+Teraudit,Tebak keadaan mata per baris,Berurutan 10-fold,Akurasi KNN (mayoritas = 0.551),0.511
+Teraudit,Tebak keadaan dari spektrum (56 fitur),Leave-one-segment-out,AUC,0.486
+Teraudit (tugas baru),Deteksi kejadian buka/tutup,Leave-one-block-out (4 blok),Recall / presisi / alarm palsu per menit,0.68 / 0.76 / 2.05
+Teraudit (tugas baru),Tebak arah transisi dari bentuk sinyal,Leave-one-out / leave-one-block-out,Akurasi,0.78 / 0.83
+Teraudit (cek label),Jeda label video vs sinyal,Bootstrap,Median jeda (detik),+0.16

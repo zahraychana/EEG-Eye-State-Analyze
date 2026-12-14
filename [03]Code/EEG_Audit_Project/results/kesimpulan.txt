@@ -1,0 +1,12 @@
+
+KESIMPULAN (dihitung dari hasil notebook)
+1. Kebocoran: akurasi KNN 0.965 dengan split acak turun menjadi 0.511 dengan split berurutan,
+   di bawah tebakan kelas terbanyak (0.551). 82% baris punya "kembaran" dalam 0,1 detik.
+2. Tanda otak: AUC alpha O1 = 0.50 dan O2 = 0.50 (p segmen 0.57 / 0.67).
+   Model 56 fitur spektrum yang diuji per segmen mencapai AUC 0.49.
+3. Sumber sinyal: di sekitar transisi sensor dahi melonjak 2.6 sampai 4.4 kali,
+   sensor oksipital hanya 1.1 sampai 1.3 kali.
+4. Arah buka/tutup terbaca dari bentuk sinyal: akurasi 0.78 (leave-one-out, p = 0.008).
+5. Label video tertinggal sekitar 0.16 detik dari puncak sinyal dahi.
+6. Detektor kejadian (jujur): recall 0.68, presisi 0.76,
+   alarm palsu 2.05 per menit (p terhadap kebetulan 0.0005).
