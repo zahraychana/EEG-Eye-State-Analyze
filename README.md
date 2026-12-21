@@ -21,12 +21,11 @@ In short, the headset reads eye events at the forehead, but in this recording it
 
 | Path | Content |
 |---|---|
-| `visual_system/EEG_Visual_System.ipynb` | Main analysis notebook (in Indonesian), from device identification to conclusions |
-| `visual_system/figures/` | The 10 figures produced by the notebook |
-| `visual_system/hasil_angka_kunci.json` | All key numbers, computed by the notebook |
+| `src/EEG_Visual_System.ipynb` | Main analysis notebook (in Indonesian), from device identification to conclusions |
+| `src/figures/` | The 10 figures produced by the notebook |
+| `src/hasil_angka_kunci.json` | All key numbers, computed by the notebook |
 | `data/eeg-headset.csv` | Dataset (14 EEG channels + eye state, 14,980 rows, 117 s) |
 | `docs/EEG_Visual_System_PPT.pptx` / `.pdf` | Final presentation slides |
-| `archive/leakage_audit/` | Earlier version of the project (leakage audit of the same dataset), kept for reference |
 
 ## How to reproduce
 
@@ -34,7 +33,7 @@ In short, the headset reads eye events at the forehead, but in this recording it
 git clone https://github.com/zahraychana/EEG-Eye-State-Analyze.git
 cd EEG-Eye-State-Analyze
 pip install -r requirements.txt
-cd visual_system
+cd src
 jupyter notebook EEG_Visual_System.ipynb   # then Run All (about 1 minute)
 ```
 
