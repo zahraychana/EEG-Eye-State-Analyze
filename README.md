@@ -1,33 +1,31 @@
-# Where Does the 97% Come From? An Audit of the EEG Eye State Dataset
+# What Can a 14-Channel EEG Headset Read? Eye Events at the Forehead, No Berger Effect at the Back
 
-Final Project, Selected Topics in Data Science: **EEG Data Analysis**.
+Final Project, Selected Topics in Data Science: **EEG Data Analysis** (Group 4, Institut Teknologi Sepuluh Nopember).
 
-The EEG Eye State dataset is often reported to predict open or closed eyes with about 97% accuracy. We analyse the dataset to find out what makes it so easy to predict, and turn the findings into a reusable audit tool.
+We analyse one public recording from an Emotiv EPOC headset (14 channels, 128 Hz, 117 s, labelled "eyes open" or "eyes closed"). The main question is which visual information this headset can read, and from which part of the head.
 
 ## Main findings
 
-| | Hypothesis | Result |
-|---|---|---|
-| H1 | Leakage | The ~97% comes from shuffling near-identical neighbouring rows. On unseen time, kNN drops from 0.96 to about 0.51. |
-| H2 | No brain signal | Occipital alpha (O1/O2) does not differ between eyes open and closed. |
-| H3 | Eye movement | The forehead sensors show about 3x more activity at each eye opening or closing. |
-| H4 | Label timing | The video labels come late relative to the eye movement, and some events are missed. |
+We fixed four hypotheses before the analysis. The order follows the analysis: the forehead first, then the back of the head, then the indices built on these rhythms.
 
-**Proposed tool:** *EEG Eye State Audit Kit*: an eye-event detector, a reusable checking tool (`src/eeg_audit.py`) and an audited release of the data.
+| | Hypothesis | Region | Result |
+|---|---|---|---|
+| H1 | Eye-state changes are strongest at the forehead sensors | Forehead | **Supported.** Forehead sensors jump 2.9-3.7× at each change, O1/O2 only 1.0-1.2×. AF3 alone separates changes from calm moments (AUC 0.97). |
+| H2 | The forehead also tells steady open eyes from steady closed eyes | Forehead | **Not supported.** When the eyes stay still, open and closed look the same (all Holm p = 1.00). |
+| H3 | Alpha at O1/O2 is higher with eyes closed (Berger effect) | Back of head | **Not supported.** Closed/open alpha ratio is 0.85 at O1 and 1.02 at O2. A positive control shows the test would catch a two-fold rise. |
+| H4 | Alertness and feeling indices change over time or with eye state | Whole head | **Not supported.** The indices do not react, and without labels they remain proxies. |
+
+In short, the headset reads eye events at the forehead, but in this recording it does not yet read vision at the back of the head.
 
 ## Repository contents
 
 | Path | Content |
 |---|---|
-| `EEG_Eye_State_Audit.ipynb` | Full analysis: Introduction, Data Description, Exploratory Data Analytics, Discussion, Conclusion |
+| `src/EEG_Visual_System.ipynb` | Main analysis notebook (in Indonesian), from device identification to conclusions |
+| `src/figures/` | The 10 figures produced by the notebook |
+| `src/hasil_angka_kunci.json` | All key numbers, computed by the notebook |
 | `data/eeg-headset.csv` | Dataset (14 EEG channels + eye state, 14,980 rows, 117 s) |
-| `figures/` | 17 figures used in the paper and slides |
-| `results/` | `results.json` (all key numbers) and `claims.csv` |
-| `outputs/` | Audited dataset, eye events, data card and audit report |
-| `src/eeg_audit.py` | Audit tool (written by the notebook) |
-| `docs/Final_Presentation.pptx` | Final presentation slides |
-
-`figures/`, `results/`, `outputs/` and `src/` are produced by running the notebook.
+| `docs/EEG_Visual_System_PPT.pptx` / `.pdf` | Final presentation slides |
 
 ## How to reproduce
 
@@ -35,16 +33,17 @@ The EEG Eye State dataset is often reported to predict open or closed eyes with 
 git clone https://github.com/zahraychana/EEG-Eye-State-Analyze.git
 cd EEG-Eye-State-Analyze
 pip install -r requirements.txt
-jupyter notebook EEG_Eye_State_Audit.ipynb   # then Run All (about 8 minutes)
+cd src
+jupyter notebook EEG_Visual_System.ipynb   # then Run All (about 1 minute)
 ```
 
-The notebook finds the data in `data/eeg-headset.csv`. On Kaggle, add the dataset as an input and it is found automatically. All randomness uses a fixed seed (`SEED = 42`).
+The notebook finds the data in `../data/eeg-headset.csv`. On Kaggle, add the dataset as an input and the notebook finds it there.
 
 ## Data source
 
 - Kaggle: [ppb00x/eeg-neuroheadset](https://www.kaggle.com/datasets/ppb00x/eeg-neuroheadset)
 - Original: [UCI Machine Learning Repository, EEG Eye State](https://archive.ics.uci.edu/dataset/264/eeg+eye+state) (Rösler & Suendermann, 2013), licence CC BY 4.0
 
-## Links
+## Limitations
 
-- Paper (IEEE, Overleaf): *add link*
+The data come from one person and 117 seconds, so the results are a case study. The recording conditions are not documented, and the video labels lag the EEG by 0.1-0.4 s.

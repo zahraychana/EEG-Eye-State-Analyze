@@ -1,0 +1,125 @@
+{
+  "fs": 128.0,
+  "lsb_uV": 0.51,
+  "closed_frac": 0.4488,
+  "glitch_rows": 4,
+  "n_segments": 24,
+  "n_transitions": 23,
+  "atten_db": -25.9806,
+  "delta_frontal": 80.14,
+  "alpha_occpar": 17.1854,
+  "label_lag_menutup": -0.125,
+  "label_lag_membuka": -0.4219,
+  "jump_frontal": [
+    2.872,
+    3.732
+  ],
+  "jump_occ": [
+    0.9602,
+    1.2373
+  ],
+  "h1_ci_separated": true,
+  "prop_rho": 0.886,
+  "prop_p": 0.0,
+  "prop_r_occ": -0.4013,
+  "auc_AF3": 0.968,
+  "auc_AF4": 0.9674,
+  "auc_F7": 0.9461,
+  "auc_F8": 0.9207,
+  "auc_O1": 0.6098,
+  "auc_O2": 0.806,
+  "auc_p_holm_AF3": 0.0279,
+  "h2_min_p_holm": 1.0,
+  "n_veog_events": 22,
+  "veog_near_trans": 0.7727,
+  "veog_same_sign": 1.0,
+  "heog_opp_balanced": 0.5,
+  "heog_one_sided": 0.5,
+  "berger_O1": [
+    0.8538,
+    0.6563,
+    1.1296
+  ],
+  "berger_p_O1": 0.8192,
+  "berger_O2": [
+    1.0175,
+    0.7523,
+    1.3033
+  ],
+  "berger_p_O2": 0.4419,
+  "berger_P8": [
+    0.9306,
+    0.7224,
+    1.1601
+  ],
+  "berger_p_P8": 0.7127,
+  "event_alpha": [
+    {
+      "jenis": "membuka",
+      "kanal": "O1",
+      "n": 6,
+      "rata2_dB": 0.079,
+      "searah_teori": "2/6",
+      "p_satu_arah": 0.5
+    },
+    {
+      "jenis": "membuka",
+      "kanal": "O2",
+      "n": 6,
+      "rata2_dB": 0.272,
+      "searah_teori": "3/6",
+      "p_satu_arah": 0.656
+    },
+    {
+      "jenis": "menutup",
+      "kanal": "O1",
+      "n": 5,
+      "rata2_dB": 1.426,
+      "searah_teori": "3/5",
+      "p_satu_arah": 0.219
+    },
+    {
+      "jenis": "menutup",
+      "kanal": "O2",
+      "n": 5,
+      "rata2_dB": 2.929,
+      "searah_teori": "4/5",
+      "p_satu_arah": 0.094
+    }
+  ],
+  "alpha_trend_rho": -0.1122,
+  "alpha_trend_p": 0.5411,
+  "robust_max_upper_ci": 1.5178,
+  "robust_min_p": 0.059,
+  "power_at_2x": {
+    "O1": 0.85,
+    "O2": 1.0
+  },
+  "h4_contrast_p_engagement": 1.0,
+  "h4_trend_engagement_terbuka": [
+    -0.2492,
+    -0.486,
+    0.0884
+  ],
+  "h4_trend_engagement_tertutup": [
+    -0.1091,
+    -0.5477,
+    0.2552
+  ],
+  "h4_contrast_p_kelelahan": 0.8763,
+  "h4_trend_kelelahan_terbuka": [
+    0.2062,
+    -0.0997,
+    0.4804
+  ],
+  "h4_trend_kelelahan_tertutup": [
+    0.0952,
+    -0.3312,
+    0.5137
+  ],
+  "events_half_p": 0.1338,
+  "h4_any": false,
+  "faa_n": 51,
+  "faa_mean": 0.0653,
+  "faa_pair_rho": 0.1791
+}
